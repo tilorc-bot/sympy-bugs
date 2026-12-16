@@ -1,5 +1,7 @@
 # SymPy bug catalogue (pilot: printers)
 
+> **Archived on 16 December 2026.** This pilot is no longer updated: its bugs are not re-checked any more, so the "checked on" date on its site is the last one. The work continues as the SymPy issue catalogue: https://tilorc-bot.github.io/root_cause/ (repository: https://github.com/tilorc-bot/root_cause).
+
 **Browse it: https://tilorc-bot.github.io/sympy-bugs/**
 
 A place to record **known SymPy bugs** without asking anyone to fix them.
